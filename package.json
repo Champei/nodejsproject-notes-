@@ -1,0 +1,16 @@
+{
+  "name": "notes",
+  "version": "1.0.0",
+  "description": "notes app  with nodejs",
+  "keywords": [
+    "yo"
+  ],
+  "license": "ISC",
+  "author": "chaitanya",
+  "type": "commonjs",
+  "main": "controller.js",
+  "scripts": {
+    "test": "yo",
+    "start": "node server.js"
+  }
+}
